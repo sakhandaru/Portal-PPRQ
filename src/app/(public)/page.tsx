@@ -16,7 +16,7 @@ export default function LandingPage() {
             Login
           </Link>
           <Link href="/alumni" className="px-4 py-2 border border-green-600 text-green-600 rounded">
-            Lihat Alumni.
+            Lihat Alumni..
           </Link>
         </div>
       </section>
